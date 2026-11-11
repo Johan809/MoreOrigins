@@ -48,5 +48,5 @@
     }
   },
   "name": "Guardian Hunter",
-  "description": "Sworn enemy of the guardians, you are immune to their power and do more damage to them."
+  "description": "Sworn enemy of the guardians: you are immune to their Mining Fatigue, deal 30% more damage to them and take 20% less damage from them."
 }

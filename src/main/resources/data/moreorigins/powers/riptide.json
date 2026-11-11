@@ -29,5 +29,5 @@
     "continuous": false
   },
   "name": "Riptide",
-  "description": "You can lauch yourself through the water at high speeds using the primary abiliy key"
+  "description": "(Primary active) While underwater, you launch yourself forward at high speed. 15s cooldown."
 }

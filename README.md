@@ -6,13 +6,13 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 
 ### Piglin Lord
 
-> Natives of the Nether, Ancient piglins whose power surpasses their predecessors.
+> Natives of the Nether, ancient piglins whose power surpasses their predecessors.
 >
 > 🟢 **All That Glitters:** Golden tools deal extra damage and golden armor has additional protection. Golden equipment lasts much longer, but non golden and non netherite equipment breaks twice as fast (crossbows excluded).
 >
-> 🟢 **Golden Sacrifice:** (Primary Active) Consuming a block of gold on your offhand grants you Strength II, Resistance II, and Regeneration II for 1m 30s, 1m 50s cooldown.
+> 🟢 **Golden Sacrifice:** (Primary Active) Consuming a block of gold in your off-hand grants you Strength II, Resistance II, and Regeneration II for 1m 30s, 1m 50s cooldown.
 >
-> 🟢 **Netherite Dexterity:** As warrior lords, ancient piglins have mastered combat in armor, and wearing the best of these gives them speed as they move.
+> 🟢 **Netherite Dexterity:** As warrior lords, ancient piglins have mastered combat in armor: wearing a full set of netherite armor gives them speed and haste.
 >
 > 🟢 **Piglin Neutrality:** Piglins do not attack you unless provoked. Brutes will still attack on sight.
 >
@@ -32,7 +32,7 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 >
 > 🔴 **Photoallergic:** You begin to burn in daylight.
 >
-> 🔴 **Land legs:** Your legs are not suited for the water, and you gain slowness II.
+> 🔴 **Land Legs:** Your legs are not suited for the water, and you gain slowness II.
 
 ### Werewolf
 
@@ -40,7 +40,7 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 >
 > 🟢 **Wolf Rampage:** At night you unleash all the power of the Werewolves, gaining strength, endurance, speed, greater jump and regeneration.
 >
-> 🟢 **Life Steal:** By making a critical hit with an empty hand, you regen some life.
+> 🟢 **Life Steal:** By making a critical hit with an empty hand, you regain some life.
 >
 > 🟢 **Light is better:** Chainmail armor is your favorite and protects you better than the others.
 >
@@ -54,9 +54,9 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 >
 > 🟡 **Carnivore:** Your diet is based solely on meat, although with some golden exceptions...
 >
-> 🔴 **Night monster:** At night, the villagers fear you and the golems attack you at first sight.
+> 🔴 **Night Monster:** At night, the villagers fear you and the golems attack you at first sight.
 >
-> 🔴 **Not suitable for the Nether:** Being the Nether very hot, it makes you very tired and gaining slowness 2.
+> 🔴 **Not suitable for the Nether:** The Nether is too hot for you: being there makes you very tired, giving you Slowness II and Weakness I.
 >
 > 🔴 **Need for Mobility:** You can not wear any heavy armor (armor with protection values higher than chainmail).
 >
@@ -76,7 +76,7 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 >
 > 🟢 **Boosting:** Trying to jump while flying with your Elytra will provide you with a small forward boost.
 >
-> 🟢 **Ender Hunter:** As a hunter of the inhabitants of the End, you can do more damage to these.
+> 🟢 **Ender Hunter:** As a hunter of the inhabitants of the End, you deal more damage to them.
 >
 > 🟡 **Fresh Air:** When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.
 >
@@ -92,33 +92,35 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 
 > Descendants of the god Poseidon himself, the Atlanteans rule the seas with their great power.
 >
-> 🟢 **Poseidon Armor:** Special armor used by the god of the sea, when using it you get a superior strength: Strength IV and Breathing outside the water(Secondary active) when using full set.
+> 🟢 **Poseidon Armor:** Special armor used by the god of the sea. Wearing the full Oceanite Armor set gives you Strength IV and lets you breathe on land.
 >
-> 🟢 **Riptide:** You can lauch yourself through the water at high speeds using the primary abiliy key.
+> 🟢 **Riptide:** (Primary active) While underwater, you launch yourself forward at high speed. 15s cooldown.
 >
-> 🟢 **True Ocean Power:** Conduits have a different effect on you, taking you to another level.
+> 🟢 **True Ocean Power:** Conduits have a different effect on you: while under Conduit Power you also get Resistance II, Regeneration II and Haste II. Conduit Power also works for you out of the water.
 >
-> 🟢 **Oceanic Weaponry:** As part of the Atlantean civilization, you have a faithful trident as your companion.
+> 🟢 **Oceanic Weaponry:** As part of the Atlantean civilization, you get a faithful trident with Loyalty I when you choose this origin.
 >
 > 🟢 **Fins:** Your underwater speed is increased.
 >
-> 🟢 **Water Vision:** You can see perfectly under the water.
+> 🟢 **Water Vision:** You get night vision while underwater.
 >
 > 🟢 **Like Water:** When underwater, you do not sink to the ground unless you want to.
 >
-> 🟢 **Guardian Hunter:** Sworn enemy of the guardians, you are immune to their power and do more damage to them.
+> 🟢 **Guardian Hunter:** Sworn enemy of the guardians: you are immune to their Mining Fatigue, deal 30% more damage to them and take 20% less damage from them.
 >
 > 🟢 **Aqua Affinity:** You may break blocks underwater as others do on land.
 >
-> 🟡 **Ocean inhabitant:** Being a acuatic being, the ocean is your home.
+> 🟡 **Ocean inhabitant:** Being an aquatic being, the ocean is your home: you spawn in a warm ocean.
 >
-> 🟡 **Gills:** You can breathe underwater, but not on land.
+> 🟡 **Gills:** You can breathe underwater, but not on land. Drinking any potion gives you back some air.
 >
 > 🔴 **Flammable:** You take double damage from fire.
 >
-> 🔴 **Not suitable for heat:** You are an aquatic creature, so very hot places are not for you.
+> 🔴 **Not suitable for heat:** You are an aquatic creature, so staying in hot places (deserts, savannas, badlands and the Nether) weakens you.
 >
-> 🔴 **Marine Diet:** You can only eat seafood, but are satiated by seafood more.(fish and kelp, with some golden exceptions...).
+> 🔴 **Sea Creature:** You count as an aquatic mob, so Impaling deals extra damage to you.
+>
+> 🔴 **Marine Diet:** You can only eat seafood (cod, salmon, tropical fish and dried kelp), with golden apples as the only exception, but they satiate you more.
 
 ### Cave Inchling
 

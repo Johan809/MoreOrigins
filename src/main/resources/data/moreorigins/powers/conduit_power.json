@@ -31,5 +31,5 @@
     "effect": "minecraft:conduit_power"
   },
   "name": "True Ocean Power",
-  "description": "Conduits have a different effect on you, taking you to another level."
+  "description": "Conduits have a different effect on you: while under Conduit Power you also get Resistance II, Regeneration II and Haste II."
 }

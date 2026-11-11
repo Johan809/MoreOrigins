@@ -59,33 +59,19 @@
     }
   },
   "air-breathing": {
-    "type": "origins:action_on_key_press",
-    "entity_action": {
-      "type": "origins:apply_effect",
-      "effect": {
-        "id": "minecraft:water_breathing",
-        "duration": 1200
-      }
-    },
-    "cooldown": 2400,
-    "hud_render": {
-      "should_render": true,
-      "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
-      "bar_index": 8
-    },
-    "key": {
-      "key": "key.origins.secondary_active",
-      "continuous": false
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 1,
+    "duration_per_stack": 40,
+    "effect": {
+      "id": "minecraft:water_breathing",
+      "ambient": true,
+      "show_particles": false,
+      "show_icon": false
     },
     "condition": {
       "type": "origins:all_of",
       "conditions": [
-        {
-          "type": "origins:fluid_height",
-          "fluid": "minecraft:water",
-          "comparison": "==",
-          "compare_to": 0
-        },
         {
           "type": "origins:equipped_item",
           "equipment_slot": "head",
@@ -130,5 +116,5 @@
     }
   },
   "name": "Poseidon Armor",
-  "description": "Special armor used by the god of the sea, when using it you get a superior strength (Use the Oceanite Armor)."
+  "description": "Special armor used by the god of the sea. Wearing the full Oceanite Armor set gives you Strength IV and lets you breathe on land."
 }
