@@ -52,5 +52,5 @@
     }
   },
   "name": "Homesick",
-  "description": "When outside of the Nether, you zombify, becoming undead and slower. You also begin to burn in daylight."
+  "description": "When outside of the Nether, you zombify, becoming undead and slower. You also burn in daylight unless you wear a helmet."
 }

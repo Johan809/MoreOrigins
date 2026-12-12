@@ -28,9 +28,7 @@ An add-on to the [Origins](https://www.curseforge.com/minecraft/mc-mods/origins)
 >
 > 🔴 **Soul Spooked:** You are afraid of Soul Fire, becoming weak when near it.
 >
-> 🔴 **Homesick:** When outside of the Nether, you zombify, becoming undead and slower.
->
-> 🔴 **Photoallergic:** You begin to burn in daylight.
+> 🔴 **Homesick:** When outside of the Nether, you zombify, becoming undead and slower. You also burn in daylight unless you wear a helmet.
 >
 > 🔴 **Land Legs:** Your legs are not suited for the water, and you gain slowness II.
 
